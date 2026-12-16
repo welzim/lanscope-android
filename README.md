@@ -1,16 +1,14 @@
 # LanScope — Android Network Scanner
 
-> Projeto público de portfólio de [Wellington Oliveira](https://welzim.github.io): um scanner de rede local para Android que junta minhas duas frentes, desenvolvimento Android e segurança da informação.
+> Projeto público de portfólio de [Wellington Oliveira](https://welzim.github.io), **em construção**: um scanner de rede local para Android que junta minhas duas frentes, desenvolvimento Android e segurança da informação. O plano está em [docs/SPRINT.md](docs/SPRINT.md) e o roadmap abaixo mostra o que já foi feito.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-000000)
-![Tests](https://img.shields.io/badge/Tests-JUnit%20%2B%20Turbine-25A162)
-![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
-## O que o app faz
+## O que o app vai fazer
 
-O LanScope descobre os dispositivos conectados na sua rede Wi-Fi, mostra IP, MAC, fabricante e portas abertas comuns, e guarda o histórico de varreduras para você perceber quando um aparelho novo aparece na rede.
+A ideia do LanScope é descobrir os dispositivos conectados na rede Wi-Fi, mostrar IP, MAC, fabricante e portas abertas comuns, e guardar o histórico de varreduras para perceber quando um aparelho novo aparece na rede.
 
 - Varredura da sub-rede local com coroutines (rápida e cancelável)
 - Lista de dispositivos com IP, hostname, MAC e fabricante
@@ -18,7 +16,7 @@ O LanScope descobre os dispositivos conectados na sua rede Wi-Fi, mostra IP, MAC
 - Histórico de varreduras salvo localmente (Room), com destaque para dispositivos novos
 - Funciona 100% offline, sem conta e sem enviar dados para fora do aparelho
 
-## Stack e arquitetura
+## Stack e arquitetura (planejado)
 
 - **Kotlin** + **Jetpack Compose** (Material 3)
 - **Clean Architecture** em camadas: `data`, `domain`, `presentation`
